@@ -1,0 +1,5 @@
+{
+  "name": "Changify",
+  "description": "Changify allows users to upload two photos — one of their childhood and one recent — and uses AI to generate a heartwarming image of both versions interacting naturally in a soft, studio-style scene.",
+  "requestFramePermissions": []
+}
